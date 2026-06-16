@@ -3,6 +3,7 @@
     "templateName": "Profilo Designer",
     "templateVersion": "1.0.0",
     "client": "Vedika Raksha",
+    "page": "womb-rest-workshop",
     "note": "Single source of truth for this profile. Every text field is bilingual { en, te }. Edit this file to rebuild the whole site — no code changes needed. Replace /public/images/* with real photos using the same file names."
   },
 
