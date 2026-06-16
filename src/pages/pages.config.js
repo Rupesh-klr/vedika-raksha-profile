@@ -23,22 +23,30 @@
 import ProfilePage from './ProfilePage.jsx';
 import WombResetWebinarPage from './WombResetWebinarPage.jsx';
 
+// Data-only pages (rendered through SiteLayout — no component file needed).
+import empowermentWorkshop from '../data/vedika-raksha-new-page.json';
+
 // Legal pages are simple JSON-driven pages (no component file needed).
 import termsConditions from '../data/vedika-raksha-profile-terms-conditions.json';
 import privacyPolicy from '../data/vedika-raksha-profile-privacy-policy.json';
 import refundCancellation from '../data/vedika-raksha-profile-refund-cancellation.json';
-
-// To add a page the EASY way, import its JSON here, e.g.:
-// import emotionalBalance from '../data/vedika-raksha-emotional-balance.json';
 
 export const pages = [
   {
     path: '/',
     aliases: ['/vedika-raksha-profile'],
     element: ProfilePage,
-    title: 'Vedika Raksha — Holistic Healer & Coach',
+    title: "Vedika Raksha — Women's Empowerment Coach & Wellness Mentor",
   },
   {
+    // 2nd workshop — Women's Empowerment (the main, current workshop).
+    path: '/vedika-raksha-new-page',
+    aliases: ['/vedika-raksha-empowerment-workshop'],
+    data: empowermentWorkshop,
+    title: "Women's Empowerment Workshop — Vedika Raksha",
+  },
+  {
+    // Kept reachable by direct link; not featured in the empowerment home nav.
     path: '/vedika-raksha-womb-rest-weekly-webniar',
     element: WombResetWebinarPage,
     title: 'Womb Reset Weekly Workshop — Vedika Raksha',

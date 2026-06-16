@@ -1379,16 +1379,23 @@ button:focus-visible {
 /* ============================================================
    STATEMENT — Our Concept / Mission / Vision
    ============================================================ */
+/* Stacked Concept / Mission / Vision sit closer together than full sections */
+.section--statement { padding-block: clamp(1.6rem, 1rem + 2.5vw, 3rem); }
+
 .statement {
   display: grid;
-  grid-template-columns: 230px 1fr;
+  grid-template-columns: 230px minmax(0, 1fr);
   gap: clamp(1.5rem, 1rem + 2vw, 3rem);
   align-items: center;
   padding: clamp(1.8rem, 1rem + 3vw, 3rem);
   border-radius: 26px;
 }
-.statement.reverse .statement-aside { order: 2; }
-.statement.reverse .statement-main { order: 1; }
+.statement-aside { grid-column: 1; }
+.statement-main { grid-column: 2; }
+/* reverse: keep the TEXT on the wide column and the number/icon on the narrow one */
+.statement.reverse { grid-template-columns: minmax(0, 1fr) 230px; }
+.statement.reverse .statement-aside { grid-column: 2; }
+.statement.reverse .statement-main { grid-column: 1; }
 .statement-aside {
   display: flex;
   flex-direction: column;
@@ -1469,8 +1476,11 @@ button:focus-visible {
 }
 
 @media (max-width: 760px) {
-  .statement { grid-template-columns: 1fr; }
+  .statement,
+  .statement.reverse { grid-template-columns: 1fr; }
+  .statement-aside,
+  .statement-main,
   .statement.reverse .statement-aside,
-  .statement.reverse .statement-main { order: initial; }
+  .statement.reverse .statement-main { grid-column: auto; }
   .statement-aside { flex-direction: row; align-items: center; }
 }

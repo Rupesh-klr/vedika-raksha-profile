@@ -9,7 +9,8 @@ static site you can host anywhere (Hostinger, Netlify, GitHub Pages, S3…).
 | Route | Page | Content file |
 |-------|------|--------------|
 | `/` (and `/vedika-raksha-profile`) | Vedika Raksha's **profile** (home) | `src/data/vedika-raksha-profile.json` |
-| `/vedika-raksha-womb-rest-weekly-webniar` | **Womb Reset** weekly workshop | `src/data/vedika-raksha-womb-rest-weekly-webniar.json` |
+| `/vedika-raksha-new-page` (and `/vedika-raksha-empowerment-workshop`) | **Women's Empowerment** workshop | `src/data/vedika-raksha-new-page.json` |
+| `/vedika-raksha-womb-rest-weekly-webniar` | **Womb Reset** weekly workshop (legacy, kept reachable) | `src/data/vedika-raksha-womb-rest-weekly-webniar.json` |
 | `/vedika-raksha-profile-terms-conditions` | Terms & Conditions | `src/data/vedika-raksha-profile-terms-conditions.json` |
 | `/vedika-raksha-profile-privacy-policy` | Privacy Policy | `src/data/vedika-raksha-profile-privacy-policy.json` |
 | `/vedika-raksha-profile-refund-cancellation` | Refund & Cancellation | `src/data/vedika-raksha-profile-refund-cancellation.json` |
@@ -27,9 +28,9 @@ The URL = the slug, e.g. a future `/vedika-raksha-emotional-balance`. See
 `?p=8` = Amber; `1` = default Rose/Plum). The choice is remembered — there's no on-screen control,
 only the number. See [`src/utils/applyPalette.js`](src/utils/applyPalette.js).
 
-**Profilo Designer** is the reusable template; **Vedika Raksha** (Womb Healing & Fertility Coach)
-is the first profile built on it. To make a new client site: copy the folder, edit the JSON, swap
-the photos.
+**Profilo Designer** is the reusable template; **Vedika Raksha** (Women's Empowerment Coach &
+Wellness Mentor) is the first profile built on it. To make a new client site: copy the folder,
+edit the JSON, swap the photos.
 
 > 📚 Full documentation is in the [`docs/`](docs/) folder — start at [docs/README.md](docs/README.md).
 
@@ -168,8 +169,8 @@ public/images/             ← placeholder art (swap with real photos)
 
 ## 🔗 Links
 
-- Website: https://live.holistichealervedika.com/
 - Instagram: https://www.instagram.com/rvvedikaraksha
 - Facebook: https://www.facebook.com/rvvedikaraksha
+- Email: rvvedikaraksha@gmail.com · WhatsApp: +91 80745 40299
 
 © Vedika Raksha. All Rights Reserved.

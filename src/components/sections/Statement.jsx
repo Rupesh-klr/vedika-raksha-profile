@@ -11,7 +11,7 @@ export default function Statement({ section }) {
   const { t } = useLanguage();
 
   return (
-    <section id={section.id} className="section">
+    <section id={section.id} className="section section--statement">
       <div className="container">
         <Reveal className={`statement glass ${section.reverse ? 'reverse' : ''}`} variant="zoom">
           <div className="statement-aside">
